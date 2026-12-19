@@ -1,0 +1,1 @@
+# Earth-Quake-Kamchatka-2025
